@@ -1,0 +1,7 @@
+import { defineConfig } from "@playwright/test";
+
+export default defineConfig({
+  testDir: "tests/e2e",
+  use: { baseURL: "http://localhost:3100", channel: "chrome" },
+  webServer: { command: "npm run start", url: "http://localhost:3100", reuseExistingServer: false },
+});
