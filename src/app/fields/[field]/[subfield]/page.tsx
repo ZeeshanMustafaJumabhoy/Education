@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Clip } from "@/components/clip";
 import { Enjoyed } from "@/components/enjoyed";
 import { PlayCard } from "@/components/play-card";
 import { Banner, Breadcrumbs, BulletList, Section } from "@/components/ui";
@@ -37,6 +38,7 @@ export default async function SubFieldPage({ params }: Props) {
       <Banner title={sub.name} hero={field.slug} heroLabel={`${field.hero.name}, your ${field.name} guide`} motto={field.hero.motto}>
         <p>{sub.summary}</p>
       </Banner>
+      <Clip key={sub.slug} id={`${field.slug}/${sub.slug}`} title={sub.name} />
       {!sub.verified && (
         <p className="mb-6 rounded-xl bg-warning-bg p-4 text-warning-text">
           Draft, not yet verified by someone working in this field.
