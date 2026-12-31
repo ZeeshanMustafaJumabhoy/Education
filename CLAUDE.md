@@ -1,8 +1,10 @@
 # Education platform (classes 8-12)
 
-Career counselling website for KPSIAJ Youth Forum. Lightweight but production quality.
+Education and mentorship website for KPSIAJ Youth Forum. Lightweight but production quality.
 
-Version 1 is built and not deployed. It is a static Next.js site (React, TypeScript, Tailwind, Zod) with no backend, database or accounts; content is typed files in `src/content/`. Add a backend only with an approved spec (accounts or admin panel).
+Visitor-facing wording says "journey", never "career".
+
+Version 1 is built and not deployed. It is a static Next.js site (React, TypeScript, Tailwind, Zod) with no accounts. The only server code is `POST /api/signup`, which stores welcome-form sign-ups in Supabase; content is typed files in `src/content/`. Extend the backend only with an approved spec.
 
 Specs are in `docs/specs/`, open questions in `docs/requirements.md`. Run and check commands are in `README.md`.
 

@@ -26,6 +26,12 @@ Utilities: `panel`, `lift`, `.banner`. Motion: `.pop`, `.stagger`, `.reveal`, `.
 `.blink`, `.cape`, `.twinkle`. Entry animations never fade text, and all motion stops
 under `prefers-reduced-motion`. Targets are at least 44px high. Light theme only.
 
+Logos: `public/logos/` (SVG, plus 4000px PNGs for print). KPSIAJ teal #007f73 and gold #c98f3a,
+Discover ED blue #00b9fc. The banner on the home page is `fair.tsx`.
+
+Opening animation: `intro.tsx`, 7s, a roadmap with an emoji stop per field, home page, once per device, with Skip (also Escape). Off under
+reduced motion, paused animations or no JavaScript. Keyframes start with `intro-` in `globals.css`.
+
 Components: `ui.tsx`, `hero.tsx`, `quiz-player.tsx`, `quiz-result.tsx`,
 `challenge.tsx`, `enjoyed.tsx`.
 

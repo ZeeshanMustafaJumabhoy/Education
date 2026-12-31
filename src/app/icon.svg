@@ -1,4 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#1e2a5a"/>
-  <path d="M32 9l6.6 14.4 15.8 1.8-11.7 10.7 3.2 15.6L32 43.6 18.1 51.5l3.2-15.6L9.6 25.2l15.8-1.8z" fill="#ffd23f" stroke="#111827" stroke-width="3" stroke-linejoin="round"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-119 247 880 880" role="img" aria-label="KPSIAJ Youth Forum"><defs>
+<linearGradient id="u" gradientUnits="userSpaceOnUse" x1="390" y1="590" x2="540" y2="420"><stop stop-color="#007f73"/><stop offset="1" stop-color="#f8c58c"/></linearGradient>
+<linearGradient id="l" gradientUnits="userSpaceOnUse" x1="0" y1="690" x2="0" y2="880"><stop stop-color="#fbd46d"/><stop offset="1" stop-color="#007f73"/></linearGradient>
+</defs>
+<circle cx="318" cy="488" r="58" fill="#007f73"/>
+<path fill="#fbd46d" d="M486 267Q489 309 530 324Q485 328 470 368Q465 325 429 309Q473 307 486 267Z"/>
+<path fill="url(#u)" d="M138 738C165 668 228 624 340 590C452 553 529 503 529 422C529 398 524 378 514 359C537 383 549 415 548 452C546 530 482 594 384 634C290 672 205 674 138 738Z"/>
+<path fill="url(#l)" d="M138 1106C106 1045 91 980 91 918C91 826 134 762 214 735C300 706 372 714 440 682C494 657 529 627 548 592C547 646 517 695 462 725C388 766 298 756 228 789C164 819 128 872 128 950C128 1009 133 1058 138 1106Z"/></svg>

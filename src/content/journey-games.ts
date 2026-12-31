@@ -1,6 +1,6 @@
 import type { Game, Mission } from "../lib/games";
 
-// One short game for each career that does not have a story game in games.ts.
+// One short game for each journey that does not have a story game in games.ts.
 
 type Option = [label: string, reply: string];
 
@@ -50,7 +50,7 @@ const G = (field: Game["field"], subField: string, slug: string, title: string, 
 
 const health = { note: "This is a story for learning, not medical advice. If you feel unwell, tell a parent and see a doctor." };
 
-export const careerGames: Game[] = [
+export const journeyGames: Game[] = [
   // Education
   G("education", "special-education", "quiet-classroom", "Quiet Classroom", "Teach Hamza, who cannot hear you.",
     "Hamza is a new student who is deaf. He uses sign language and reads faces. Help him join your lesson.",

@@ -11,6 +11,9 @@ const swept = "M54 80C48 28 118 18 146 40L170 34 156 52C162 62 154 80 146 86 140
 const bun = "M54 82C50 36 82 34 90 36 78 10 122 10 110 36 118 34 150 40 146 82 130 68 112 62 100 56 88 68 70 70 54 82Z";
 
 const looks: Record<string, Look> = {
+  // The two characters a visitor can choose on the welcome form.
+  trailblazer: { hair: "#1f2937", hairPath: spiky, suit: "#1d4ed8", cape: "#dc2626", emblem: "M108 150l-22 26h12l-6 20 24-30h-13Z" },
+  visionary: { hair: "#4c1d95", hairPath: long, suit: "#be185d", cape: "#7c3aed", emblem: "M100 152l8 16 18 2-13 12 4 17-17-9-17 9 4-17-13-12 18-2Z" },
   "computer-science": { hair: "#22d3ee", hairPath: spiky, suit: "#1d4ed8", cape: "#4338ca", emblem: "M88 160l-10 10 10 10M112 160l10 10-10 10M104 156l-8 28", visor: true },
   law: { hair: "#1f2937", hairPath: swept, suit: "#9f1239", cape: "#d97706", emblem: "M100 154v30M84 160h32M84 160l-7 14h14ZM116 160l-7 14h14Z" },
   medical: { hair: "#2dd4bf", hairPath: bob, suit: "#0f766e", cape: "#e2e8f0", emblem: "M94 156h12v10h10v12h-10v10H94v-10H84v-12h10Z" },

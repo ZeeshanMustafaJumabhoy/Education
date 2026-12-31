@@ -7,7 +7,7 @@ import { fields } from "@/lib/content";
 export const metadata: Metadata = { title: "Your matches" };
 
 export default function Result() {
-  const careers = fields.flatMap((field) =>
+  const journeys = fields.flatMap((field) =>
     field.subFields.map(({ slug, name, summary, tags }) => ({
       id: slug,
       name,
@@ -21,7 +21,7 @@ export default function Result() {
   return (
     <div className="mx-auto max-w-3xl">
       <PageHeading title="Your matches">Three paths worth a closer look.</PageHeading>
-      <QuizResult questions={quiz} careers={careers} />
+      <QuizResult questions={quiz} journeys={journeys} />
     </div>
   );
 }

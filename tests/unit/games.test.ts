@@ -7,7 +7,7 @@ import { recognises, runProgram, shuffled } from "../../src/lib/games";
 const missions = games.flatMap((game) => game.missions.map((mission) => ({ game: game.slug, mission })));
 
 describe("games", () => {
-  it("gives every career page exactly one game", () => {
+  it("gives every journey page exactly one game", () => {
     for (const field of fields) {
       for (const sub of field.subFields) expect(gamesFor(field.slug, sub.slug), sub.slug).toHaveLength(1);
     }

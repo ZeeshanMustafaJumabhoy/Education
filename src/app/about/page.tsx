@@ -9,7 +9,7 @@ export default function About() {
   return (
     <>
       <Breadcrumbs trail={[{ label: "Home", href: "/" }, { label: "About" }]} />
-      <PageHeading title="About">{site.tagline} from {site.name}, {site.organisation}. It helps students explore careers before they choose one.</PageHeading>
+      <PageHeading title="About">{site.tagline} from {site.name}, {site.organisation}. It helps students explore new fields and find their own journey.</PageHeading>
       <div className="grid gap-5 md:grid-cols-2">
         <Section title="Reading your results">
           <p>The quiz compares what you say you enjoy with what each path often involves. It is not a test of ability.</p>
@@ -21,7 +21,12 @@ export default function About() {
           </p>
         </Section>
         <Section title="Your privacy">
-          <p>No account, no tracking, no ads. Your answers stay on this device.</p>
+          <p>No account, no tracking, no ads. Your quiz and game answers stay on this device.</p>
+          <p className="mt-2">
+            The welcome form sends your name and your email or phone number to the forum, which keeps them to know who
+            visited and to contact you. To have them deleted, ask the forum team. Clearing the data below removes only
+            the copy on this device.
+          </p>
           <ClearData />
         </Section>
       </div>

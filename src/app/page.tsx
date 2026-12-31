@@ -1,20 +1,26 @@
 import Link from "next/link";
 import { Dragon } from "@/components/dragon";
+import { Fair } from "@/components/fair";
+import { Greeting, HeroWord, MyHero } from "@/components/greeting";
 import { Hero } from "@/components/hero";
+import { Intro } from "@/components/intro";
 import { button, CardLink } from "@/components/ui";
 import { fields } from "@/lib/content";
 
 export default function Home() {
   return (
     <>
+      <Intro />
+      <Fair />
       <header className="banner panel mb-10 px-4 pb-6 pt-16 text-center sm:p-12" style={{ background: "var(--night)" }}>
         <Dragon />
         <span className="comet" aria-hidden="true" />
-        <h1 className="pop font-comic text-5xl tracking-wide [text-shadow:4px_4px_0_#000] sm:text-7xl">
-          Not sure what to do next?
+        <MyHero className="pop mx-auto -mt-10 w-32 sm:w-40" />
+        <h1 className="pop font-comic text-5xl tracking-wide [overflow-wrap:anywhere] [text-shadow:4px_4px_0_#000] sm:text-7xl">
+          <Greeting fallback="Not sure what to do next?" />
         </h1>
         <p className="mx-auto mt-4 max-w-xl text-lg">
-          Every hero starts there. Explore careers, try small missions and notice what you enjoy.
+          Every <HeroWord /> starts there. Explore new fields, try small missions and notice what you enjoy.
         </p>
         <div className="mx-auto mt-6 flex max-w-xs flex-col gap-4 text-ink sm:max-w-none sm:flex-row sm:justify-center">
           <Link href="/quiz" className={`${button} bg-pop!`}>Take the quiz</Link>

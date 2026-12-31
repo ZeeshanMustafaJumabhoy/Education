@@ -8,12 +8,13 @@ import type { Question } from "@/lib/schema";
 import { isComplete, rank, type Candidate } from "@/lib/score";
 import { save } from "@/lib/storage";
 import { tagLabels } from "@/lib/tags";
+import { Greeting, MyHero } from "./greeting";
 import { Hero } from "./hero";
 import { button } from "./ui";
 
-export type CareerOption = Candidate & { name: string; summary: string; field: string; fieldName: string };
+export type JourneyOption = Candidate & { name: string; summary: string; field: string; fieldName: string };
 
-export function QuizResult({ questions, careers }: { questions: Question[]; careers: CareerOption[] }) {
+export function QuizResult({ questions, journeys }: { questions: Question[]; journeys: JourneyOption[] }) {
   const router = useRouter();
   const answers = useAnswers(questions.length);
   const complete = isComplete(answers, questions);
@@ -26,8 +27,12 @@ export function QuizResult({ questions, careers }: { questions: Question[]; care
 
   return (
     <>
+      <p className="mb-4 font-comic text-3xl tracking-wide text-primary [overflow-wrap:anywhere]">
+        <MyHero className="w-28" />
+        <Greeting />
+      </p>
       <ol className="stagger grid gap-5">
-        {rank(answers, questions, careers).map((match, i) => (
+        {rank(answers, questions, journeys).map((match, i) => (
           <li key={match.id} data-theme={match.field} className="panel flex flex-col items-center gap-4 p-5 sm:flex-row">
             <div className="banner w-32 shrink-0 rounded-xl border-[3px] border-ink">
               <Hero field={match.field} className="w-full" />

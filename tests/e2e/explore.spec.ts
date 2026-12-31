@@ -157,7 +157,13 @@ test.describe("quiz", () => {
         },
       });
     });
-    await openQuiz(page);
+    // With no storage the visitor counts as new, so the welcome form comes first.
+    await page.route("**/api/signup", (route) => route.fulfill({ status: 201, json: {} }));
+    await page.goto("/quiz");
+    await page.getByLabel("Your first name").fill("Ali");
+    await page.getByText("Trailblazer", { exact: true }).click();
+    await page.getByLabel("Email or phone number").fill("ali@example.com");
+    await page.getByRole("button", { name: "Start my journey" }).click();
     await answer(page, 12, 1);
     await expect(page.getByText(/^Why: you enjoy/)).toHaveCount(3);
   });

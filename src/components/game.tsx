@@ -5,6 +5,7 @@ import { useCallback, useState } from "react";
 import type { Game } from "@/lib/games";
 import { save, useStored } from "@/lib/storage";
 import { Enjoyed } from "./enjoyed";
+import { Greeting, MyHero } from "./greeting";
 import { Hint, WordHelp } from "./help";
 import { MissionBoard, missionText, Screen } from "./missions";
 import { button } from "./ui";
@@ -34,6 +35,10 @@ export function GamePlayer({ game }: { game: Game }) {
     return (
       <section className="panel pop p-6 text-center">
         <h2 className="font-comic text-4xl tracking-wide text-accent">Game complete!</h2>
+        <MyHero className="mx-auto w-32" />
+        <p className="mt-2 text-xl font-bold [overflow-wrap:anywhere]">
+          <Greeting />
+        </p>
         <p className="mt-2 text-lg font-bold">You finished all {total} missions of {game.title}.</p>
         {game.links && (
           <div className="mt-3">
@@ -51,7 +56,7 @@ export function GamePlayer({ game }: { game: Game }) {
         <div className="mt-4 flex flex-wrap justify-center gap-3">
           <button type="button" onClick={restart} className={button}>Play again</button>
           <Link href={`/fields/${game.field}${game.subField ? `/${game.subField}` : ""}`} className={`${button} bg-pop!`}>
-            Read about this career
+            Explore this journey
           </Link>
         </div>
       </section>

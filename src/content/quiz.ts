@@ -7,7 +7,7 @@ const q = (id: string, text: string, ...options: [string, Tag, Tag][]) => ({
   options: options.map(([label, first, second]) => ({ text: label, tags: [first, second] })),
 });
 
-// Each interest appears in exactly six options, so no career gets a head start.
+// Each interest appears in exactly six options, so no journey gets a head start.
 export const quiz = quizSchema.parse([
   q("free-day", "You have a free day. What sounds best?",
     ["Crack a tough puzzle or strategy game", "logic", "maths"],

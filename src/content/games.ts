@@ -1,6 +1,6 @@
 import { z } from "zod";
 import { gameSchema, type Game } from "../lib/games";
-import { careerGames } from "./career-games";
+import { journeyGames } from "./journey-games";
 
 const yes = (label: string, reply: string) => ({ label, correct: true, reply });
 const no = (label: string, reply: string) => ({ label, correct: false, reply });
@@ -9,7 +9,7 @@ const skip = (label: string, why: string) => ({ label, correct: false, why });
 const row = (label: string, answer: number, why: string) => ({ label, answer, why });
 
 export const games: Game[] = z.array(gameSchema).parse([
-  ...careerGames,
+  ...journeyGames,
   {
     slug: "network-rescue",
     field: "computer-science",

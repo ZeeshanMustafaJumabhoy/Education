@@ -114,7 +114,7 @@ test("works by keyboard, keeps progress, and clears from About", async ({ page }
   await expect(page.getByText("Mission 1 of 5")).toBeVisible();
 });
 
-test("is reachable from the career pages", async ({ page }) => {
+test("is reachable from the journey pages", async ({ page }) => {
   test.slow();
   for (const game of games) {
     await page.goto(`/fields/${game.field}${game.subField ? `/${game.subField}` : ""}`);
