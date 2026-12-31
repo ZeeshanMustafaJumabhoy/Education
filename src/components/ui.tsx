@@ -13,7 +13,7 @@ export function Breadcrumbs({ trail }: { trail: { label: string; href?: string }
           <li key={item.label} className="flex items-center gap-x-2">
             {index > 0 && <span aria-hidden="true">/</span>}
             {item.href ? (
-              <Link href={item.href} className="inline-flex min-h-11 items-center underline">
+              <Link href={item.href} className="inline-flex min-h-11 min-w-11 items-center underline">
                 {item.label}
               </Link>
             ) : (

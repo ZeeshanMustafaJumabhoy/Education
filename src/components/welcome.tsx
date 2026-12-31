@@ -95,7 +95,7 @@ export function Welcome() {
       </div>
       <div className="panel pop relative m-auto w-full max-w-md p-5">
       <FairBadge className="mb-3" />
-      <h2 id="welcome-title" className="font-comic text-4xl tracking-wide text-primary">
+      <h2 id="welcome-title" className="font-comic text-3xl tracking-wide text-primary sm:text-4xl">
         Every journey begins with a name. What&apos;s yours?
       </h2>
       <form noValidate onSubmit={submit} className="mt-3 grid gap-3">
