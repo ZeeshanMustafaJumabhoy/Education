@@ -1,40 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
-
-/** One short scene per sub field, drawn in a 360 x 240 box. Each drawing's resting state is its final picture. */
-export type Scene = { captions: [string, string, string]; art: ReactNode };
-
-const ink = { stroke: "#111827", strokeWidth: 3, strokeLinejoin: "round" as const, strokeLinecap: "round" as const };
-
-/** Start delay in seconds. */
-const at = (s: number, more?: CSSProperties): CSSProperties => ({ animationDelay: `${s}s`, ...more });
-
-function Person({ x, y, shirt, skin = "#f6c9a0", hair = "#1f2937", hood }: { x: number; y: number; shirt: string; skin?: string; hair?: string; hood?: boolean }) {
-  return (
-    <g transform={`translate(${x} ${y})`}>
-      <path d="M-34 66C-34 30-20 18 0 18s34 12 34 48Z" fill={shirt} {...ink} />
-      {hood && <path d="M-32 14C-36-44 36-44 32 14 20 30-20 30-32 14Z" fill={shirt} {...ink} />}
-      <circle r={22} fill={skin} {...ink} />
-      {hood ? (
-        <path d="M-20-6C-10-26 10-26 20-6Z" fill="#030712" />
-      ) : (
-        <path d="M-22-2C-28-34 28-36 22-2 12-14-4-12-10-18-12-8-18-4-22-2Z" fill={hair} {...ink} />
-      )}
-      <circle cx={-8} cy={2} r={3} fill="#111827" />
-      <circle cx={8} cy={2} r={3} fill="#111827" />
-      <path d={hood ? "M-7 13q9 1 15-4" : "M-7 10q7 8 14 0"} fill="none" {...ink} />
-    </g>
-  );
-}
-
-function Label({ x, y, fill = "#fff", size = 13, children }: { x: number; y: number; fill?: string; size?: number; children: ReactNode }) {
-  return (
-    <text x={x} y={y} textAnchor="middle" fill={fill} fontSize={size} fontWeight={800}>
-      {children}
-    </text>
-  );
-}
-
-const floor = <path d="M0 214h360v26H0Z" fill="#ffffff" opacity={0.08} />;
+import { at, floor, ink, Label, Person, type Scene } from "./kit";
 
 const ai: ReactNode = (
   <>
@@ -199,8 +164,7 @@ const computing: ReactNode = (
   </>
 );
 
-/** Keyed by `field/sub-field`. Sub fields without an entry show no clip. */
-export const scenes: Record<string, Scene> = {
+export const computer: Record<string, Scene> = {
   "computer-science/artificial-intelligence": {
     captions: ["A person asks the AI a question.", "It searches documents for useful pages (RAG).", "The language model (LLM) writes an answer from them."],
     art: ai,

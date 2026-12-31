@@ -10,7 +10,7 @@
   .clip ol { margin-block: 0.25rem; font-size: 0.8125rem; line-height: 1.15rem; }
 }
 
-.clip-pop, .clip-rise, .clip-grow, .clip-up, .clip-sort { transform-box: fill-box; transform-origin: center; }
+.clip-pop, .clip-rise, .clip-grow, .clip-up, .clip-sort, .clip-pulse, .clip-spin, .clip-wave { transform-box: fill-box; transform-origin: center; }
 .clip-pop { animation: clip-pop 0.5s cubic-bezier(0.2, 1.7, 0.4, 1) both; }
 .clip-rise { animation: clip-rise 0.6s ease-out both; }
 .clip-grow { transform-origin: left; animation: clip-grow 0.45s ease-out both; }
@@ -23,6 +23,11 @@
 .clip-attack { animation: clip-attack 1.1s ease-in both; }
 .clip-alarm { animation: clip-alarm 0.5s steps(1) 4; }
 .clip-caption { animation: clip-rise 0.4s ease-out both; }
+.clip-progress { transform-origin: left; animation: clip-grow 2.5s linear both; }
+.clip-flash { animation: clip-flash 2.4s ease-in-out both; }
+.clip-pulse { animation: clip-pulse 0.8s ease-in-out 8; }
+.clip-spin { animation: clip-spin 2s linear 4; }
+.clip-wave { animation: clip-wave 1.2s ease-out 4 both; }
 
 @keyframes clip-pop { from { scale: 0; opacity: 0; } }
 @keyframes clip-rise { from { translate: 0 14px; opacity: 0; } }
@@ -35,3 +40,7 @@
 @keyframes clip-bug { from { translate: 60px 0; opacity: 0; } 25%, 75% { translate: 0 0; opacity: 1; } to { translate: -20px -30px; opacity: 0; scale: 1; } }
 @keyframes clip-attack { from { translate: 0 0; opacity: 1; } 85% { opacity: 1; } to { translate: 58px var(--to-y); opacity: 0; } }
 @keyframes clip-alarm { 50% { fill: #ef4444; } }
+@keyframes clip-flash { from { opacity: 0; } 15%, 80% { opacity: 1; } to { opacity: 0; } }
+@keyframes clip-pulse { 50% { scale: 1.15; } }
+@keyframes clip-spin { to { rotate: 360deg; } }
+@keyframes clip-wave { from { scale: 0.3; opacity: 0; } 30% { opacity: 1; } }
