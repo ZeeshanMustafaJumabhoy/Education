@@ -1,6 +1,6 @@
 # Requirements
 
-Status: draft, waiting for the user's answers. No code before the spec is approved.
+Status: version 1 spec approved 2026-12-27 and built, not deployed. New features still need an approved spec before code.
 
 ## Audience (stated by the user)
 - Students of classes 8-12, at most university first and second year.
@@ -22,6 +22,7 @@ pick a field blindly.
 - Each field shows what the work in it is like (description was cut off).
 - Beginner-friendly, in the spirit of hackme.com.
 - An attractive quiz or activity instead of full games, because time is short.
+  Later changed: short career games added (see `specs/career-games.md`).
 
 ## Answers
 The user accepted the proposed defaults (2026-12-27). See `specs/career-counselling.md`.

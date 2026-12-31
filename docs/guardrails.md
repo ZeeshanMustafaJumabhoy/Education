@@ -23,5 +23,6 @@ Plugins: claude-security, frontend-design.
   Test with `python3 .claude/hooks/test_guard.py`. A safety net, not a sandbox.
 - `.claude/rules/`: security, frontend, backend.
 
-## Decide after the stack is chosen
-React/Next.js and database-specific skills, shadcn MCP, CI pipeline, dependency audit command.
+## Still to decide
+The stack is Next.js (see `specs/career-counselling.md`). Open: React/Next.js-specific skills,
+shadcn MCP, CI pipeline, dependency audit command. Database skills wait until there is a database.
